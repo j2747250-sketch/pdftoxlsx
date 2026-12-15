@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Statement PDF to Excel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="head">
+      <h1>Statement PDF → Excel</h1>
+      <p class="sub">Convert your bank statement PDF into an Excel file (.xlsx). The file is processed in your browser and is never uploaded.</p>
+    </header>
+
+    <section class="card">
+      <label id="drop" class="drop" for="file">
+        <strong>Choose a PDF file</strong>
+        <span>or drag and drop it here</span>
+        <input id="file" type="file" accept="application/pdf,.pdf">
+      </label>
+      <p id="status" class="status" role="status"></p>
+    </section>
+
+    <section id="result" class="card" hidden>
+      <div class="result-head">
+        <div>
+          <h2 id="summary"></h2>
+          <p id="fileinfo" class="muted"></p>
+        </div>
+        <button id="download" class="btn" type="button">Download Excel</button>
+      </div>
+      <div class="table-wrap">
+        <table id="preview">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p id="more" class="muted"></p>
+    </section>
+
+    <footer class="foot">
+      <p>Works offline. No data leaves this page.</p>
+    </footer>
+  </main>
+
+  <script src="vendor/pdf.min.js"></script>
+  <script src="extract.js"></script>
+  <script src="vendor/xlsx.full.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
